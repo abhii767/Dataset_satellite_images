@@ -1,0 +1,31 @@
+{
+  "download": {
+    "target_dir": "/path/to/output/directory",
+    "earth_engine_project": "your-earth-engine-project-id",
+    "target_images": 25000,
+    "max_attempts": 20000,
+    "checkpoint_interval": 20,
+    "min_building_pixels": 500,
+    "min_vegetation_pixels": 300,
+    "min_water_pixels": 0,
+    "mask_timeout": 300,
+    "rgb_timeout": 600,
+    "random_seed": 68,
+    "region_buffer_meters": 1500,
+    "mask_scale_meters": 10,
+    "building_raster_scale_meters": 25,
+    "geotiff_scale_meters": 3,
+    "sentinel2_date_range": {
+      "start": "2022-01-01",
+      "end": "2024-12-31"
+    },
+    "cloud_percentage_threshold": 20,
+    "cloud_percentage_relaxed": 30
+  },
+  "visualize": {
+    "default_directories": [
+      "/path/to/dataset1",
+      "/path/to/dataset2"
+    ]
+  }
+}
